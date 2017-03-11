@@ -16,7 +16,8 @@ To make it, you should write code in test based development mindset.
 Routinely writing unit test will make your code more safety, reliable, easier to debug.
 
 # Preparation
-
+Before you write test, you need to make testing possible.
+Select **Build Setting** in your target, then set **Defines Module** to YES.
 
 
 
