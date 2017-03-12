@@ -42,6 +42,16 @@ Open a new Unit Test file, then you can see some initial method.
 <li>This method is sample method. So you can modify if you want to change method name or remove etc..</li>
 </ul>
 </ul>
+<br>
+<ul>Let's try simple test
+<li>
+<b>XCTAssertTrue</b> can check condition like following code.
+</li>
+<pre>
+<code>
+let vc = UIStoryboard(name: "Main", bundle: nil).instantiateInitialViewController()
+XCTAssertTrue(vc != nil)
+</code>
+</pre>
 
-
-
+</ul>
