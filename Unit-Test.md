@@ -26,9 +26,21 @@ Open your project navigation, select <b>Build Setting</b> in your target, then s
 Open a new Unit Test file, then you can see some initial method.
 <ul>
 <li>setUp</li>
+<ul>
+<li>This method is called before the invocation of each test method.</li>
+</ul>
 <li>tearDown</li>
+<ul>
+<li>This method is called after the invocation of each test method.</li>
+</ul>
 <li>testExample</li>
+<ul>
+<li>This method is sample method. So you can modify if you want to change method name or remove etc..</li>
+</ul>
 <li>testPerformanceExample</li>
+<ul>
+<li>This method is sample method. So you can modify if you want to change method name or remove etc..</li>
+</ul>
 </ul>
 
 
