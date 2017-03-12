@@ -16,10 +16,20 @@ To make it, you should write code in test based development mindset.<br>
 Routinely writing unit test will make your code more safety, reliable, easier to debug.<br>
 
 # Preparation
-Before you write test, you need to make testing possible.<br>
-Open your project navigation, select **Build Setting** in your target, then set **Defines Module** to YES.
+if you make a new project or new add cocoa touch framework, Xcode automatically make Unit Test file per target.<br>
+<ul>
+<li>Before you write test, you need to make testing possible.
+Open your project navigation, select <b>Build Setting</b> in your target, then set <b>Defines Module</b> to YES.</li>
+</ul>
 
-
+# Practice
+Open a new Unit Test file, then you can see some initial method.
+<ul>
+<li>setUp</li>
+<li>tearDown</li>
+<li>testExample</li>
+<li>testPerformanceExample</li>
+</ul>
 
 
 
