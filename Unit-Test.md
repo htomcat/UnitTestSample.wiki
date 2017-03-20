@@ -66,4 +66,12 @@ XCTAssertFalse(vc != nil)
 </pre>
 Probabely you can see red light.<br>
 It means the test was failed.<br>
+<br>
+On the other hand, <b>XCTAssertNotNil</b> is also how to check nil.
+<pre>
+<code>
+let vc = UIStoryboard(name: "Main", bundle: nil).instantiateInitialViewController()
+XCTAssertNotNil(vc)
+</code>
+</pre>
 </ul>
