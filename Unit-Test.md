@@ -22,7 +22,8 @@ if you make a new project or new add cocoa touch framework, Xcode automatically 
 Open your project navigation, select <b>Build Setting</b> in your target, then set <b>Defines Module</b> to YES.</li>
 </ul>
 
-# Practice
+# Usage
+## Initial Method
 Open a new Unit Test file, then you can see some initial method.
 <ul>
 <li>setUp</li>
@@ -42,8 +43,9 @@ Open a new Unit Test file, then you can see some initial method.
 <li>This method is sample method. So you can modify if you want to change method name or remove etc..</li>
 </ul>
 </ul>
-<br>
-<ul>Let's try simple test
+
+## Practice
+<ul>
 <li>
 <b>XCTAssertTrue</b> can check condition like following code.
 </li>
@@ -53,5 +55,15 @@ let vc = UIStoryboard(name: "Main", bundle: nil).instantiateInitialViewControlle
 XCTAssertTrue(vc != nil)
 </code>
 </pre>
-
+if your test succeed, you can see green light.<br>
+In this above case, probably your test could succeed.<br>
+Otherwise, if you use <b>XCTAssertFalse</b>, you can see the different test result.<br>
+<pre>
+<code>
+let vc = UIStoryboard(name: "Main", bundle: nil).instantiateInitialViewController()
+XCTAssertFalse(vc != nil)
+</code>
+</pre>
+Probabely you can see red light.<br>
+It means the test was failed.<br>
 </ul>
