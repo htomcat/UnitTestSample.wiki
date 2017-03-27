@@ -19,7 +19,12 @@ Routinely writing unit test will make your code more safety, reliable, easier to
 if you make a new project or new add cocoa touch framework, Xcode automatically make Unit Test file per target.<br>
 <ul>
 <li>Before you write test, you need to make testing possible.
-Open your project navigation, select <b>Build Setting</b> in your target, then set <b>Defines Module</b> to YES.</li>
+Open your project navigation, select <b>Build Setting</b> in your target, then set <b>Defines Module</b> to YES.<br>
+If you get the following error, you should set main target's <b>Enable Testability</b> to YES in Build Setting.<br>
+<code>
+Module was not compiled for testing
+</code>
+</li>
 </ul>
 
 # Usage
