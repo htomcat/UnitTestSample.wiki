@@ -52,7 +52,7 @@ Open a new Unit Test file, then you can see some initial method.
 ## Practice
 <ul>
 <li>
-<b>XCTAssertTrue</b> can check condition like following code.
+<b>XCTAssertTrue</b> can comfirm condition is true like following code.
 </li>
 <pre>
 <code>
